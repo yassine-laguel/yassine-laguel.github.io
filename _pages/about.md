@@ -40,6 +40,19 @@ Generally speaking, I am interested in optimization problems involving uncertain
     <ul style="list-style-type: none; padding-left: 0; font-size: 15px;">
         <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
             <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">Sep-01-2025 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              Tùng Nguyễn Thanh has started his PhD under the supervision of <a href="https://samuelvaiter.com"
+                   style="color: #007bff; text-decoration: none;"
+                   onmouseover="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onmouseout="this.style.color='#007bff'; this.style.textDecoration='none';"
+                   onfocus="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onblur="this.style.color='#007bff'; this.style.textDecoration='none';">Samuel Vaiter</a> and myself. Welcome Tùng!
+            </div>
+        </li> 
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
                 <span style="font-weight: bold; font-size: 18px;">Aug-01-2025 :</span>
             </div>
             <div style="flex-grow: 1;">
@@ -65,6 +78,19 @@ Generally speaking, I am interested in optimization problems involving uncertain
             </div>
             <div style="flex-grow: 1;">
               With Pierre-Alexandre Mattei, Patricia Reynaud-Bouret, and Mira Shevchenko, we organised Journée PS-MAASAI.
+            </div>
+        </li>
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">Jan-12-2024 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              <a href="https://sofianetanji.com"
+                   style="color: #007bff; text-decoration: none;"
+                   onmouseover="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onmouseout="this.style.color='#007bff'; this.style.textDecoration='none';"
+                   onfocus="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onblur="this.style.color='#007bff'; this.style.textDecoration='none';">Sofiane Tanji </a> is visiting me for two weeks. 
             </div>
         </li>        
         <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
