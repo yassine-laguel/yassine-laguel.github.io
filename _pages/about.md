@@ -16,7 +16,7 @@ Prior to this position, I was a postdoctoral researcher at Rutgers University, w
 
 Generally speaking, I am interested in optimization problems involving uncertainty and their applications, in both stochastic programming and machine learning.  A common thread in my research is the design and analysis of numerical algorithms to address risk in data-driven applications, notably in Federated Learning (see the webpage of our recent [project &#916;-FL](/projects/sfl-overview/)).
 
-<div style="font-family: Arial, sans-serif;">
+<!-- <div style="font-family: Arial, sans-serif;">
   <b style="font-size:22px; font-family: 'Lora', sans-serif; margin-bottom: 10px; display: block;">Open Positions</b>
   <ul style="list-style-type: none; padding-left: 0; font-size: 15px;">
       <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
@@ -33,11 +33,53 @@ Generally speaking, I am interested in optimization problems involving uncertain
           </div>
       </li>
   </ul>
-</div>
+</div> -->
 
 <div style="font-family: Arial, sans-serif;">
     <b style="font-size:22px; font-family: 'Lora', sans-serif; margin-bottom: 10px; display: block;">News</b>
     <ul style="list-style-type: none; padding-left: 0; font-size: 15px;">
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">Aug-01-2025 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              I’ve been awarded a national grant! The ANR JCJC ADAR (Adaptive Distributional and Algorithmic Robustness), with funding of €274,000.
+            </div>
+        </li> 
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">Jun-27-2025 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              Presenting our works on stochastic min-max problems at <a href="https://europt2025.org"
+                   style="color: #007bff; text-decoration: none;"
+                   onmouseover="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onmouseout="this.style.color='#007bff'; this.style.textDecoration='none';"
+                   onfocus="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onblur="this.style.color='#007bff'; this.style.textDecoration='none';">EUROPT</a> in Southampton.
+            </div>
+        </li> 
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">Apr-29-2025 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              With Pierre-Alexandre Mattei, Patricia Reynaud-Bouret, and Mira Shevchenko, we organised Journée PS-MAASAI.
+            </div>
+        </li>        
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">Dec-16-2024 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              With Elena Di Bernardino, Damien Garreau, Thomas Laloe, Patricia Reynaud-Bouret, Mira Shevchenko, Samuel Vaiter, and Vincent Vandewalle we organised the conference <a href="https://sites.google.com/view/ims-icsds2024/home"
+                   style="color: #007bff; text-decoration: none;"
+                   onmouseover="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onmouseout="this.style.color='#007bff'; this.style.textDecoration='none';"
+                   onfocus="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onblur="this.style.color='#007bff'; this.style.textDecoration='none';">ICSDS</a>, in Nice.
+            </div>
+        </li>
         <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
             <div style="flex-shrink: 0; margin-right: 10px;">
                 <span style="font-weight: bold; font-size: 18px;">Sep-26-2024 :</span>
@@ -49,6 +91,19 @@ Generally speaking, I am interested in optimization problems involving uncertain
                    onmouseout="this.style.color='#007bff'; this.style.textDecoration='none';"
                    onfocus="this.style.color='#0056b3'; this.style.textDecoration='underline';"
                    onblur="this.style.color='#007bff'; this.style.textDecoration='none';">paper</a> on high probability guarantees for non-convex stochastic min-max problems was accepted to Neurips 2024. See you in Vancouver!
+            </div>
+        </li>
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">Sep-01-2024 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              I'm joining the a national grant project led by my colleague <a href="https://samuelvaiter.com"
+                   style="color: #007bff; text-decoration: none;"
+                   onmouseover="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onmouseout="this.style.color='#007bff'; this.style.textDecoration='none';"
+                   onfocus="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onblur="this.style.color='#007bff'; this.style.textDecoration='none';">Samuel Vaiter</a>. The ANR PRC project MAD (for Mathematics of Automatic Differentiation), with a funding of 571,000€.
             </div>
         </li>
         <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
