@@ -40,6 +40,61 @@ Generally speaking, I am interested in optimization problems involving uncertain
     <ul style="list-style-type: none; padding-left: 0; font-size: 15px;">
         <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
             <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">July-06-2026 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              Presenting our work on adaptive pareto optimization at EUROPT 2026, in Linz. 
+            </div>
+        </li>
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">June-22-2026 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              Giving a lecture on multi-objective optimization at the great retreat organized by the OR dept. from CERMICS in Fréjus.
+            </div>
+        </li>
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">June-17-2026 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              Member of the organizing committee for the <a href="https://indico.math.cnrs.fr/event/15835/#:~:text=La%2011ème%20édition%20des,le%20sud%20de%20la%20France."
+                   style="color: #007bff; text-decoration: none;"
+                   onmouseover="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onmouseout="this.style.color='#007bff'; this.style.textDecoration='none';"
+                   onfocus="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onblur="this.style.color='#007bff'; this.style.textDecoration='none';">Journées Stats du Sud</a>, in Nice. 
+            </div>
+        </li>        
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">Mar-16-2026 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              Member of the organizing committee for <a href="https://mode2026.sciencesconf.org/resource/page/id/3"
+                   style="color: #007bff; text-decoration: none;"
+                   onmouseover="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onmouseout="this.style.color='#007bff'; this.style.textDecoration='none';"
+                   onfocus="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onblur="this.style.color='#007bff'; this.style.textDecoration='none';">SMAI-MODE 2026</a>, in Nice. 
+            </div>
+        </li>
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">Jan-22-2026 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              New <a href="https://arxiv.org/pdf/2601.13448"
+                   style="color: #007bff; text-decoration: none;"
+                   onmouseover="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onmouseout="this.style.color='#007bff'; this.style.textDecoration='none';"
+                   onfocus="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onblur="this.style.color='#007bff'; this.style.textDecoration='none';">preprint</a> on adaptive pareto optimization, an exciting research direction at the intersection of multi-objective optimization, bilevel programming, and fair machine learning. 
+            </div>
+        </li> 
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
                 <span style="font-weight: bold; font-size: 18px;">Sep-01-2025 :</span>
             </div>
             <div style="flex-grow: 1;">
