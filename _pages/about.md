@@ -59,7 +59,7 @@ Generally speaking, I am interested in optimization problems involving uncertain
                 <span style="font-weight: bold; font-size: 18px;">June-17-2026 :</span>
             </div>
             <div style="flex-grow: 1;">
-              Member of the organizing committee for the <a href="https://indico.math.cnrs.fr/event/15835/#:~:text=La%2011ème%20édition%20des,le%20sud%20de%20la%20France."
+              Member of the organizing committee for the <a href="https://indico.math.cnrs.fr/event/15835/"
                    style="color: #007bff; text-decoration: none;"
                    onmouseover="this.style.color='#0056b3'; this.style.textDecoration='underline';"
                    onmouseout="this.style.color='#007bff'; this.style.textDecoration='none';"
