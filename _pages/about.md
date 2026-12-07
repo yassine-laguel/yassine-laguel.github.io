@@ -40,6 +40,40 @@ Generally speaking, I am interested in optimization problems involving uncertain
     <ul style="list-style-type: none; padding-left: 0; font-size: 15px;">
         <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
             <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">Nov-25-2026 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              Presenting our work on adaptive Pareto optimization at the Fall Workshop on Optimization and Machine Learning, Toulouse. 
+            </div>
+        </li>
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">Nov-25-2026 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              Presenting our work on adaptive Pareto optimization at the Gatsby Computational Neuroscience Unit's External Seminar Series, in London.  
+            </div>
+        </li>
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
+                <span style="font-weight: bold; font-size: 18px;">Oct-01-2026 :</span>
+            </div>
+            <div style="flex-grow: 1;">
+              Fanny Mas has started her PhD under the supervision of <a href="https://echzhen.com"
+                   style="color: #007bff; text-decoration: none;"
+                   onmouseover="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onmouseout="this.style.color='#007bff'; this.style.textDecoration='none';"
+                   onfocus="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onblur="this.style.color='#007bff'; this.style.textDecoration='none';">Evgenii Chzhen</a>, <a href="https://echzhen.com"
+                   style="color: #007bff; text-decoration: none;"
+                   onmouseover="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onmouseout="this.style.color='#007bff'; this.style.textDecoration='none';"
+                   onfocus="this.style.color='#0056b3'; this.style.textDecoration='underline';"
+                   onblur="this.style.color='#007bff'; this.style.textDecoration='none';">Nicolas Schreuder</a>, and myself. Welcome Fanny!   
+            </div>
+        </li>
+        <li style="margin-bottom: 15px; display: flex; align-items: flex-start;">
+            <div style="flex-shrink: 0; margin-right: 10px;">
                 <span style="font-weight: bold; font-size: 18px;">Jul-06-2026 :</span>
             </div>
             <div style="flex-grow: 1;">
